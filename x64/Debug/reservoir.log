@@ -1,0 +1,18 @@
+﻿  MyString.cpp
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(31,17): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(53,17): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(73,12): warning C4244: return: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(83,8): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(89,8): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(127,14): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(128,14): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(243,13): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(249,2): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(250,2): error C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(259,13): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(268,16): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(269,2): error C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\ivanr\source\repos\MyString\MyString\MyString.cpp(270,2): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  reservoir.cpp
+  Создание кода...
+C:\Users\ivanr\source\repos\reservoir\reservoir\Reservoir.h(119,1): warning C4715: Reservoir::compareSurfaceArea: значение возвращается не при всех путях выполнения
